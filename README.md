@@ -15,7 +15,7 @@
 ---
 
 ## 📖 Sobre mim
-Sou apaixonada por tecnologia e estou em transição de carreira, deixando a área da saúde para me dedicar ao desenvolvimento de sistemas.  
+Sou apaixonada por tecnologia.  
 Meu objetivo é unir **dedicação, organização e curiosidade** para criar soluções que impactem positivamente a vida das pessoas.  
 
 ---
